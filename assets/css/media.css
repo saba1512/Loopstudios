@@ -1,0 +1,229 @@
+@media (min-width: 768px) {
+    .burger {
+        display: none;
+    }
+
+    header{
+        background: linear-gradient(#0000004a, #0000004a), url(../img/desktop/image-hero-desktop.jpg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 700px;
+        padding: 30px 0px;
+    }
+    
+    .header_content{
+        max-width: 90%;
+        margin: auto;
+    }
+    
+    .head-container nav{
+        display: block;
+    }
+    
+    .head-container nav ul{
+        display: flex;
+        gap: 2rem;
+    }
+    
+    .head-container nav ul li{
+        list-style: none;
+        font-size: 18px;
+        cursor: pointer;
+    }
+    
+    .head-container nav ul li a{
+        text-decoration: none;
+        color: white;
+        font-family: "Josefin Sans", sans-serif;
+        font-weight: 500;
+        transition: 0.5s;
+    }
+    
+    .head-container nav ul li a:hover{
+        color: red;
+    }
+    
+    .hero{
+        margin-top: 170px;
+        width: 600px;
+    }
+    
+    .hero h2{
+        font-size: 70px;
+        
+    }
+    
+    .br{
+        display: none;
+    }
+    
+    
+    /* ---------------- done */
+    
+    .first-section{
+        display: flex;
+        /* justify-content: center; */
+        max-width: 90%;
+        margin: 7rem auto 0;
+        padding: 0px;
+        /* max-width: 1200px; */
+
+        text-align: left;
+    }
+
+    .interactive-m{
+        display: none;
+    }
+
+    .interactive-d{
+        display: block;
+        width: 650px !important;
+        height: 530px;
+    }
+
+    .text{
+        height: 400px;
+        margin-top: 150px;
+        width: 400px;
+        padding: 40px;
+        margin-left: -300px;
+        background-color: white;
+    }
+    .text p{
+        margin-top: 30px !important;
+        width: auto;
+        margin: auto;
+    }
+
+    .text h3{
+        font-size: 40px;
+        width: 350px;
+        font-family: "Josefin Sans", sans-serif;
+
+    }
+
+
+    /* --------------------------------------------- */
+    /* --------------------------------------------- */
+    /* --------------------------------------------- */
+    /* --------------------------------------------- */
+
+
+    .card__grid{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    .img-m{
+        display: none;
+    }
+
+    .img-d{
+        display: block;
+        width: 100%;
+    }
+
+    .card h3{
+        left: 20px;
+    }
+
+    .section__card__header{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .btn__bottom{
+        display: none;
+    }
+    .btn__header{
+        display: block;
+    }
+
+
+
+    /* ---------------------footer--------------------- */
+
+    footer{
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+    }
+    .footer-content{
+        margin-top: 50px;
+        background-color: black;
+        height: auto;
+        width: 100%;
+        padding: 30px 50px;
+    }
+
+    .logos{
+        display: flex;
+        gap: 20px;
+        justify-content: space-between;
+    }
+
+    .logo{
+        width: 150px;
+    }
+
+    .links{
+        display: flex;
+        margin-top: 20px;
+        gap: 15px;
+        justify-content: space-between;
+        margin-bottom: 20px;
+    }
+
+    .link ul{
+        display: flex;
+        gap: 20px;
+    }
+
+}
+
+
+@media (min-width: 1024px){
+    .interactive-d{
+        display: block;
+        width: 700px !important;
+        height: 570px;
+    }
+
+    .text{
+        height: 300px;
+        margin-top: 240px;
+        width: 600px;
+        padding: 40px;
+        margin-left: -170px;
+        background-color: white;
+
+        text-align: left;
+
+        /* border: 1px solid red; */
+    }
+
+    .interactive-d{
+        width: 700px !important;
+        height: 530px;
+    }
+
+
+
+
+    .card__grid{
+        grid-template-columns: repeat(4, 1fr);
+
+    }
+}
+
+
+@media (min-width: 1250px) {
+    .header_content, .first-section, .second-section{
+        max-width: 1100px
+    }
+    .hero{
+        width: 650px;
+    }
+}
